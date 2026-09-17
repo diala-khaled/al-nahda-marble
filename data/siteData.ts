@@ -21,8 +21,7 @@ export const siteConfig = {
   googleMapsUrl: "https://maps.app.goo.gl/cdk8UAin4yFbrJH8A?g_st=atm",
 
   // عدّل هذا الرابط عند نشر الموقع فعليًا (يُستخدم في Metadata وStructured Data)
-  siteUrl: "https://alnahda-marble.sa",
-
+siteUrl: "https://al-nahda-marble-bwzw.vercel.app",
   defaultWhatsappMessage:
     "السلام عليكم، أريد الاستفسار عن خدمات جلي وتلميع الرخام.",
 };
