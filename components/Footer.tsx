@@ -85,7 +85,7 @@ export default function Footer() {
           © {year} {siteConfig.nameAr}. جميع الحقوق محفوظة.
         </p>
         <p className="mx-auto mt-1 max-w-6xl text-center font-arabic text-[10px] text-ivory/30">
-          أبو الحسن
+          إدارةأبوالحسن
         </p>
       </div>
     </footer>

@@ -18,7 +18,7 @@ export const siteConfig = {
   phoneIntl: "+966532643851", // بدون رموز أو مسافات لاستخدامه في روابط wa.me
   whatsappNumber: "966532643851", // يُستخدم مباشرة في رابط wa.me
 
-  googleMapsUrl: "https://maps.app.goo.gl/cdk8UAin4yFbrJH8A?g_st=atm",
+  googleMapsUrl: "https://maps.app.goo.gl/9tHKE3CpwMMBkYZ67",
 
   // عدّل هذا الرابط عند نشر الموقع فعليًا (يُستخدم في Metadata وStructured Data)
 siteUrl: "https://al-nahda-marble-bwzw.vercel.app",
@@ -118,11 +118,11 @@ export const worksGallery = [
   { id: 1, titleAr: "جلي وتلميع رخام في الرياض", image: "work-1.webp" },
   { id: 2, titleAr: "تلميع أرضيات الرخام", image: "work-2.webp" },
   { id: 3, titleAr: "تنظيف وتلميع السيراميك", image: "work-3.webp" },
-  { id: 4, titleAr: "جلي وتلميع الرخام في صالة منزل", image: "work-4.webp" },
+  { id: 4, titleAr: " جلي وتلميع واجهات رخام  ", image: "work-4.webp" },
   { id: 5, titleAr: "تلميع أرضية رخام في مدخل فيلا", image: "work-5.webp" },
   { id: 6, titleAr: "جلي وتلميع سلالم الرخام", image: "work-6.webp" },
-  { id: 7, titleAr: "تنظيف وتلميع البورسلان", image: "work-7.webp" },
-  { id: 8, titleAr: "جلي واجهات الحجر في الرياض", image: "work-8.webp" },
+  { id: 7, titleAr: "تنظيف وتلميع جدران رخام", image: "work-7.webp" },
+  { id: 8, titleAr: "جلي بلاط صالة في الرياض", image: "work-8.webp" },
   { id: 9, titleAr: "تنظيف وتلميع الأحواش والأرضيات", image: "work-9.webp" },
 ];
 
